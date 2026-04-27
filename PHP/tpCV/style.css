@@ -1,0 +1,158 @@
+/* Reset simple */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* Container */
+form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Sections */
+fieldset {
+    border: none;
+    margin-bottom: 20px;
+}
+
+/* Section title */
+h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Inputs */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.2s;
+}
+
+/* Focus effect */
+input:focus, select:focus, textarea:focus {
+    border-color: #4a90e2;
+}
+
+/* Spacing */
+div {
+    margin-bottom: 12px;
+}
+
+/* Error message */
+span {
+    color: red;
+    font-size: 12px;
+    margin-top: 4px;
+    display: block;
+}
+
+/* Button */
+input[type="submit"] {
+    background: #4a90e2;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover {
+    background: #357abd;
+}
+
+
+/* style cv */
+
+/* Container global */
+.cv-container{
+    display: flex;
+    max-width: 900px;
+    margin: 50px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+}
+
+/* LEFT */
+.cv-left{
+    width: 35%;
+    background: linear-gradient(180deg, #1e3a8a, #2563eb);
+    color: white;
+    padding: 30px;
+}
+
+.cv-left h2{
+    margin-bottom: 10px;
+    color: white;
+}
+
+.cv-left p{
+    margin: 5px 0;
+    opacity: 0.8;
+}
+
+/* Skills */
+.skills{
+    margin-top: 20px;
+}
+
+.skill{
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin: 5px 5px 0 0;
+    font-size: 12px;
+}
+
+/* RIGHT */
+.cv-right{
+    width: 65%;
+    padding: 30px;
+    background: #f8fafc;
+}
+
+.cv-section{
+    margin-bottom: 25px;
+}
+
+.cv-section h3{
+    color: #1e3a8a;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+/* Badge niveau */
+.badge{
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}

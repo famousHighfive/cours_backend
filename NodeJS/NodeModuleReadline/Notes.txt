@@ -1,0 +1,51 @@
+- Le module Readline permet de lire des entrées utilisateur depuis le terminal ligne par ligne
+
+	* process.stdin ==> entrée clavier
+	* process.stdout ==< affichage terminal
+
+- const readline = require('readline')
+
+- Création d'un interface readline ( utile pour poser des questions )
+
+* const rl = readline.createInterface({	
+		input: process.stdin,
+		output: process.stdout	
+						});
+
+Explication : INPUT est ce qu ele user tape
+	      OUTPUT est ce que node affiche
+
+- La méthode pour poser une question est rl.question()
+	
+	rl.question("Quel est ton nom", (answer) => {
+		console.log("Hello", answer);
+		rl.close();
+	})
+
+- Methode recommandée
+const ask = (question) => {
+    return new Promise(resolve => {
+        rl.question(question, resolve)
+    })
+}
+
+async function main(){
+    const name = await ask("Ton nom")
+    const age = await ask("Ton age")
+
+    console.log(`Salut ${name}, ${age} ans`);
+    rl.close()
+}
+main()
+
+-----------------------------
+
+const today = new Date(); // Creer la date actuelle
+
+const jour = String(today.getDate()).padStart(2, '0');
+const mois = String(today.getMonth() + 1).padStart(2, '0');
+const annee = today.getFullYear();
+
+const dateFormatee = `${jour}/${mois}/${annee}`;
+
+console.log(dateFormatee);

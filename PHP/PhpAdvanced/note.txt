@@ -1,0 +1,2 @@
+Je suis Famous
+Et ce fichier est pour un test js.

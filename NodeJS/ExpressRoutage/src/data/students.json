@@ -1,0 +1,12 @@
+[
+  { "id": "s1", "firstName": "Lucas", "lastName": "Bernard", "email": "lucas.bernard@email.com", "level": "L1" },
+  { "id": "s2", "firstName": "Emma", "lastName": "Robert", "email": "emma.robert@email.com", "level": "L2" },
+  { "id": "s3", "firstName": "Hugo", "lastName": "Petit", "email": "hugo.petit@email.com", "level": "L3" },
+  { "id": "s4", "firstName": "Chloé", "lastName": "Dubois", "email": "chloe.dubois@email.com", "level": "M1" },
+  { "id": "s5", "firstName": "Nathan", "lastName": "Moreau", "email": "nathan.moreau@email.com", "level": "M2" },
+  { "id": "s6", "firstName": "Léa", "lastName": "Garcia", "email": "lea.garcia@email.com", "level": "L1" },
+  { "id": "s7", "firstName": "Tom", "lastName": "Roux", "email": "tom.roux@email.com", "level": "L2" },
+  { "id": "s8", "firstName": "Manon", "lastName": "Fournier", "email": "manon.fournier@email.com", "level": "L3" },
+  { "id": "s9", "firstName": "Enzo", "lastName": "Girard", "email": "enzo.girard@email.com", "level": "M1" },
+  { "id": "s10", "firstName": "Camille", "lastName": "Andre", "email": "camille.andre@email.com", "level": "M2" }
+]

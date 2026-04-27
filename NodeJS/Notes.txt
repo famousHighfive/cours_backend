@@ -1,0 +1,159 @@
+- Le Serveur Web envoie des fichiers statiques ( HTML, CSS... )
+Ex : Utilisateur (navigateur) --> Demande une page --> Serveur web --> Renvoie la page HTML
+
+- Le Serveur d'Application fait le traitement dynamique ( calcul, Base de Donnée )
+Utilisateur (navigateur) --> Demande "Mon panier" -->
+Serveur web --> passe au serveur d'application -->
+Serveur d'application fait le calcul et renvoie le résultat -->
+Serveur web renvoie la réponse à l'utilisateur
+
+- Les bases de données sont des collections d'informations : c'est un endroit ou on range des informations un peu comme un classeur EXEL ou on stocke des feuilles avec des données.
+ * BASES DE DONNEES RELATIONNELLES = Tableaux avec des lignes et colonnes
+ * BASES DE DONNEES NON RELATIONNELLES = Autres formats plus libres, pas en tableau.
+
+Il y a 2 types parceque chaque types a ses avantages selon ce que je veux faire.
+ * Les bases relationnelles sont très structurées, parfaites quand tu as des données bien organisées et liées entre elles (ex : gestion bancaire).
+ * Les bases NoSQL sont plus flexibles, utiles quand les données sont plus variées ou qu’on veut faire ça rapidement (ex : réseaux sociaux, gros volumes de données).
+
+- C’est quoi un protocole ?
+
+Un protocole, c’est un **ensemble de règles** qui définissent **comment deux machines communiquent entre elles**. C’est un peu comme une langue commune pour que tout le monde se comprenne.
+
+Résumé simple :
+
+| Protocole | Usage principal                  | Sécurité          |
+| --------- | -------------------------------- | ----------------- |
+| HTTP      | Transfert pages web              | Non sécurisé      |
+| HTTPS     | Transfert sécurisé pages web     | Chiffré (SSL/TLS) |
+| FTP       | Transfert de fichiers            | Variable          |
+| API REST  | Communication entre applications | Souvent via HTTPS |
+| WebSocket | Communication en temps réel      | Souvent via HTTPS |
+
+==> Exemple concret :
+
+Quand tu tapes `https://monsite.com` dans ton navigateur :
+
+1. Le navigateur utilise **HTTPS** pour demander la page au serveur web.
+2. Le serveur web peut faire appel à un serveur d’application (qui peut utiliser une API REST) pour récupérer des données.
+3. Tout ça se passe grâce aux protocoles qui assurent que le message arrive bien, dans le bon format, et en sécurité.
+
+
+| Méthode | Action                          | Utilisation typique                  |
+| ------- | ------------------------------- | ------------------------------------ |
+| GET     | Lire/obtenir une ressource      | Afficher une page                    |
+| POST    | Envoyer/créer une ressource     | Envoyer un formulaire                |
+| PUT     | Remplacer une ressource entière | Modifier un objet complet            |
+| DELETE  | Supprimer une ressource         | Supprimer un objet                   |
+| PATCH   | Modifier partiellement          | Modifier un ou deux champs seulement |
+| HEAD    | Obtenir info sur ressource      | Vérifier l’état d’une page           |
+
+LES CODES D'ETAT
+
+| Code | Signification          |
+| ---- | ---------------------- |
+| 1xx  | Information            |
+| 2xx  | Succès ✅               |
+| 3xx  | Redirection 🔄         |
+| 4xx  | Erreur côté client ❌   |
+| 5xx  | Erreur côté serveur 💥 |
+
+
+------------ CREATION D'UN SERVER AVEC NODE js
+
+------------MODULE
+import http from 'http' 
+const port = 9000
+const server = http.createServer((request, response) => {
+    response.writeHead(200, {'Content-Type': 'text/html; charset=utf-8'});
+    response.end('Hello world from module 🤳')
+})
+
+// Le server ecoute sur un port donné
+server.listen(port, () => {
+    console.log(`le serveur ecoute sur le port ${port}`);
+    
+})
+
+----------COMMONjs
+
+const http = require('http') 
+const port = 8000
+const server = http.createServer((request, response) => {
+    response.writeHead(200, {'Content-Type': 'text/html; charset=utf-8'});
+    response.end('Hello world node js 🤳')
+})
+
+// Le server ecoute sur un port donné
+server.listen(port, () => {
+    console.log(`le serveur ecoute sur le port ${port}`);
+    
+})
+
+console.log('hello node.js 🤳 !');
+
+---------Avec le setHeader pour separer le codeStatus du header on a :
+
+import http from 'http' 
+const port = 9000
+const server = http.createServer((request, response) => {
+    // response.writeHead(200, {'Content-Type': 'text/html; charset=utf-8'});
+    response.setHeader('Content-Type', 'text/html; charset=utf-8')
+    response.statusCode = 404;
+    response.end('Hello world from module 🤳')
+})
+
+// Le server ecoute sur un port donné
+server.listen(port, () => {
+    console.log(`le serveur ecoute sur le port ${port}`);
+    
+})
+
+
+
+--------- Dans le terminal
+
+brunel.kougblenou@POSTE-0500 MINGW64 ~/Documents/BackEnd/Node
+$ node --watch app.js
+Restarting 'app.js'
+le serveur ecoute sur le port 9000
+
+--------------------------------------------------------------
+
+- Le module http nous permet de creer un serveur
+- Le module url nous permet de travailler avec les url, il nous permet de lire les differentes parties d'une Url
+
+Pour decomposer une URL on l'a parse. 
+const parseUrl = url.parse(myUrl) => // Resultat: chaque partie de myUrl a savoir le host, le protocol, le port...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
